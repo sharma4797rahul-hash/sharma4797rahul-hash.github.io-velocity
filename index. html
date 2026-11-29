@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELOCITY | Beyond The Road</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- 3D WORLD -->
+    <canvas id="world"></canvas>
+
+    <!-- NAVIGATION -->
+    <header class="navbar">
+
+        <div class="logo">
+            V<span>.</span>
+            <small>VELOCITY MOTOR CO.</small>
+        </div>
+
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#design">DESIGN</a>
+            <a href="#engineering">ENGINEERING</a>
+            <a href="#journey">JOURNEY</a>
+        </nav>
+
+        <button id="soundToggle">SOUND OFF</button>
+
+    </header>
+
+
+    <!-- HOME -->
+    <section class="section hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">THE NEW VELOCITY GT</p>
+
+            <h1>
+                BUILT TO<br>
+                <span>BREAK AWAY.</span>
+            </h1>
+
+            <p>
+                A new expression of motion.
+                Precision shaped by the wind.
+                Engineered for the feeling beyond numbers.
+            </p>
+
+            <a href="#design" class="explore">
+                EXPLORE THE MACHINE ↓
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- DESIGN -->
+    <section class="section information" id="design">
+
+        <div class="info-box">
+
+            <p class="eyebrow">01 — EXTERIOR DESIGN</p>
+
+            <h2>THE ART OF<br><span>ARRIVING.</span></h2>
+
+            <p>
+                Every surface has a purpose.
+                Aerodynamic bodywork, aggressive proportions
+                and carefully engineered details.
+            </p>
+
+            <div class="specification">
+                <strong>0.28</strong>
+                <small>DRAG COEFFICIENT · CONCEPT TARGET</small>
+            </div>
+
+        </div>
+
+        <div class="floating-label">
+            ACTIVE AERODYNAMICS ↗
+        </div>
+
+    </section>
+
+
+    <!-- ENGINEERING -->
+    <section class="section information" id="engineering">
+
+        <div class="info-box right">
+
+            <p class="eyebrow">02 — ENGINEERING</p>
+
+            <h2>POWER WITH<br><span>PURPOSE.</span></h2>
+
+            <p>
+                Experience responsive electric performance,
+                intelligent energy management and precision handling.
+            </p>
+
+            <div class="spec-container">
+
+                <div>
+                    <strong>640</strong>
+                    <small>CONCEPT HP</small>
+                </div>
+
+                <div>
+                    <strong>3.2s</strong>
+                    <small>0-100 KM/H TARGET</small>
+                </div>
+
+            </div>
+
+            <small>Illustrative concept specifications.</small>
+
+        </div>
+
+    </section>
+
+
+    <!-- JOURNEY -->
+    <section class="section information" id="journey">
+
+        <div class="info-box">
+
+            <p class="eyebrow">03 — THE JOURNEY</p>
+
+            <h2>NO TWO<br><span>ROUTES ALIKE.</span></h2>
+
+            <p>
+                From mountain roads to futuristic cities
+                and endless desert highways.
+                Discover a different world with every scroll.
+            </p>
+
+            <button onclick="window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            })">
+                REPLAY JOURNEY ↗
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section class="section final-section">
+
+        <div>
+            <p class="eyebrow">THE NEXT CHAPTER STARTS HERE</p>
+
+            <h2>MAKE ROOM<br>FOR <span>MORE.</span></h2>
+
+            <p>VELOCITY GT — DESIGNED FOR THE DRIVE.</p>
+
+            <a href="mailto:hello@example.com">
+                REGISTER YOUR INTEREST ↗
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- PROGRESS -->
+    <div class="progress">
+
+        <span id="sceneName">COASTLINE</span>
+
+        <div class="progress-line">
+            <div id="progressBar"></div>
+        </div>
+
+        <span id="progressText">00%</span>
+
+    </div>
+
+
+    <!-- THREE.JS -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
